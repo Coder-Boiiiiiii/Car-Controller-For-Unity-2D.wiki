@@ -36,12 +36,12 @@
 
 _These are read-only values_
 
-Current_Gear - The current gear (the one displayed on the "Gear_Text".
+**Current_Gear** - The current gear (the one displayed on the "Gear_Text".
 
-Current_Gear_num - The current gear number.
+**Current_Gear_num** - The current gear number.
 
-is_reversing - boolean for if the car is reversing.
+**is_reversing** - boolean for if the car is reversing.
 
-is_braking - boolean for if the car is braking.
+**is_braking** - boolean for if the car is braking.
 
-speed_is_zero - boolean for if the car's speed is 0.
+**speed_is_zero** - boolean for if the car's speed is 0.
